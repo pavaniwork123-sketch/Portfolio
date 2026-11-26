@@ -1,0 +1,640 @@
+body{
+    padding:0px 50px;
+    word-spacing: 2px;
+    letter-spacing: 0.2px;
+}
+:root{
+    --text-color:white;
+    --bg-color:rgb(68, 65, 65);
+}
+.light header{
+    top: 0px;
+    left: 0px;
+    position: fixed;
+    background-color: white;
+    height: 50px;
+    width: 100vw;
+}
+.light footer{
+    color:white;
+    background-color: purple;
+    text-align: center;
+    height: 30px;
+    padding: 10px;
+}
+.light header h2{
+    position:fixed;
+    height: 30px;
+    background-color: white;
+    display:inline;
+    color: purple;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left; 
+    padding:0px 100px 0px 120px;
+    margin-top: 14px;
+}
+.light header div{
+    margin-top: 10px;
+    background-color: white;
+    position: fixed;
+    right:90px;
+    display:inline;
+}
+.light #links a{
+text-decoration: none;
+padding:5px;
+height: 30px;
+width:25px;
+margin:10px;
+font-family: Arial, Helvetica, sans-serif;
+font-size:1.3em;
+color:rgb(27, 27, 66);
+transition: 0.5s;
+}
+.light #links a:hover{
+    background-color: rgb(163, 156, 163);
+    text-decoration: 2px solid purple;
+    border-radius: 10px;
+    color: purple;
+    cursor: pointer;
+}
+.light #links i{
+    color:black;
+}
+.light #links button{
+    font-size: 15px;
+    text-align: center;
+}
+.light #name-section{
+    padding:50px 100px;
+    margin-top: 40px;
+    color:white;
+    font-size: 18px;
+    height: 80vh;
+    width: 75vw;
+    background-color: purple; 
+    display: inline-flex;
+    gap:150px;
+    margin-right: 100px;
+}
+.light #about{
+    padding:50px 100px;;
+    margin-top:0px;
+    text-align: center;
+    color:white;
+    height: 80vh;
+    width: 75vw;
+    background-color: rgb(150, 19, 150);
+}
+.light #projects{
+    padding:50px 100px;
+    margin-top:0px;
+    text-align: center;
+    color:white;
+    height: max-content;
+    width: 75vw;
+    background-color: rgb(150, 19, 150);
+}
+.light #about > h2,p{
+    margin-top: 50px;
+}
+.light #about>p{
+    place-self: center;
+    font-size: 18px;
+    text-align: justify;
+    height: max-content;
+    width:80%;
+}
+.light #text{
+    height:auto;
+    width: 500px;
+}
+.light #btn1,.light #btn2{
+    height:50px;
+    width: 150px;
+    font-size: medium; 
+    border:1px solid grey;
+    border-radius: 10px;
+    background-color: purple;
+    color:white;
+    cursor: pointer;
+}
+.light #btn1:hover,.light #btn2:hover{
+    background-color:rgb(216, 9, 216);
+}
+.light #theme-btn{
+    padding:2px;
+    height: 30px;
+    width:60px;
+    margin:10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:1.3em;
+    border: 2px double rgb(150, 19, 150);
+    border-radius: 5px;
+}
+.light #sms:hover{
+    background-color: rgb(216, 32, 216);
+    color:white;
+    cursor: pointer;
+}
+.light #logo-section{
+    margin:50px 50px;
+    height: 300px;
+    width: 300px;
+    outline: 1px solid rgb(77, 73, 77);
+    color:aliceblue;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 18px;
+    background-color: rgb(206, 10, 206);
+}
+.light #logo-section :hover{
+    font-size: 20px;
+    transform: translateY(-2px);
+}
+.light #technical,#contact{
+    padding:50px 100px;
+    margin-top:0px;
+    text-align: center;
+    color:white;
+    height: 90vh;
+    width: 75vw;
+    background-color:purple;
+}
+.light #skills-container{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: row;
+    gap:30px
+}
+.light .card{
+    height: 250px;
+    width: 400px;
+    border: 1px solid rgb(165, 149, 165);
+    border-radius:10px;
+    background-color: rgb(179, 107, 179);
+    text-align: center;
+    transition: 0.5s;
+}
+.light #card:hover{
+    transform: translateY(-3px);
+}
+.light .skills p {
+padding: 8px;
+text-align: center;
+justify-content: center;
+margin-top:0px;
+margin-bottom: 0px;
+font-size: 18px;
+display: inline;
+height: 33px;
+width: 100px;
+background-color: rgb(219, 153, 219);
+border:1px solid white;
+border-radius: 5px;
+}
+.light .skills{
+    margin:40px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:10px
+    
+}
+.light .skills >p:hover{
+    background-color: rgb(240, 179, 240);
+    transform: translateY(-3px);
+}
+.light #projects-box{
+    margin-top:40px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 20px;
+}
+.light .project-card{
+    padding:10px 20px;
+    height: 450px;
+    width:380px;
+    border-radius: 10px;
+    background-color: rgb(153, 63, 153);
+    color:white;
+    text-align: left;
+}
+.light .project-card p{
+    margin-top:15px;
+    text-align: justify;
+}
+.light img{margin: 20px;
+    height:200px;
+    width:350px; 
+    border-radius: 5px;   
+}
+.light #tools span{
+height: 15px;
+width: 50px;
+background-color: white;
+border-radius: 5px;
+color:rgb(63, 56, 63);
+text-align: justify;
+padding: 3px;
+}
+.light #contact-fields{
+    margin:90px 0px;
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+}
+.light .links{
+    height: 30px;
+    width:300px;
+    padding:6px 10px;
+    background-color: rgb(204, 95, 204);
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.light .links a{
+    padding:5px 5px 10px;
+    display: inline;
+    text-decoration: none;
+    color: white;
+}
+.light i{
+    color: white;
+    font-size: large;
+}
+.light input{
+    height: 30px;
+    width:250px;
+    background-color: rgb(204, 95, 204);
+    color: white;
+    border:none;
+    border-radius: 5px;
+    margin:10px 0px;
+}
+.light #message{
+    height: 100px;
+    width:250px;
+    background-color: rgb(204, 95, 204);
+    color: white;
+    border:none;
+    border-radius: 5px;
+    margin:10px 0px;
+}
+.light input::placeholder{
+    color: white;
+    padding:5px 10px;
+}
+.light #message::placeholder{
+    padding-left: 10px;
+    text-align: left;
+}
+.light form{
+    color:white;
+    padding: 20px 20px;
+    height: 80%;
+    width: 40%;
+    background-color: rgb(156, 45, 156);
+    display: flex;
+    flex-direction: column;
+    border: none;
+    border-radius: 5px;
+}
+.light #contact-text{
+    text-align: left ;
+    align-content: center;
+    height: max-content;
+    width: 50%;
+}
+.light #contact-text h1{
+    margin-top: 5px;
+    margin-bottom:5px;  
+}
+.light #sms{
+    height: 30px;
+    width: max-content;
+    padding: 5px 10px;
+    background-color: blueviolet;
+    border:none;
+    border-radius: 5px;
+    color:white;
+    transition:0.2s;
+}
+.light #sms:hover{
+    background-color: rgb(43, 6, 250);
+}
+
+
+.dark header{
+    top: 0px;
+    left: 0px;
+    position: fixed;
+    background-color: var(--bg-color);
+    height: 50px;
+    width: 100vw;
+}
+.dark footer{
+    color:white;
+    background-color: var(--bg-color);
+    text-align: center;
+    height: 30px;
+    padding: 10px;
+}
+.dark header h2{
+    position:fixed;
+    height: 30px;
+    background-color: var(--bg-color);;
+    display:inline;
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left; 
+    padding:0px 100px 0px 120px;
+    margin-top: 14px;
+}
+.dark header div{
+    margin-top: 10px;
+    background-color: var(--bg-color);
+    position: fixed;
+    right:90px;
+    display:inline;
+}
+.dark #links a{
+text-decoration: none;
+padding:5px;
+height: 30px;
+width:25px;
+margin:10px;
+font-family: Arial, Helvetica, sans-serif;
+font-size:1.3em;
+color:var(--text-color);
+transition: 0.5s;
+}
+.dark #links a:hover{
+    background-color: black;
+    text-decoration: 2px solid var(--bg-color);
+    border-radius: 10px;
+    color: var(--text-color);
+    cursor: pointer;
+}
+.dark #links i{
+    color:rgb(243, 243, 15);
+}
+.dark #name-section{
+    padding:50px 100px;
+    margin-top: 40px;
+    color:white;
+    font-size: 18px;
+    height: 80vh;
+    width: 75vw;
+    background-color: rgb(71, 70, 70); 
+    display: inline-flex;
+    gap:150px;
+    margin-right: 100px;
+}
+.dark #about{
+    padding:50px 100px;;
+    margin-top:0px;
+    text-align: center;
+    color:white;
+    height: 80vh;
+    width: 75vw;
+    background-color: var(--bg-color);
+}
+.dark #projects{
+    padding:50px 100px;
+    margin-top:0px;
+    text-align: center;
+    color:white;
+    height: max-content;
+    width: 75vw;
+    background-color: var(--bg-color);
+}
+.dark #about > h2,p{
+    margin-top: 50px;
+}
+.dark #about>p{
+    place-self: center;
+    font-size: 18px;
+    text-align: justify;
+    height: max-content;
+    width:80%;
+}
+.dark #text{
+    height:auto;
+    width: 500px;
+}
+.dark #btn1,.dark #btn2{
+    height:50px;
+    width: 150px;
+    font-size: medium; 
+    border:1px solid grey;
+    border-radius: 10px;
+    background-color: var(--bg-color);
+    color:white;
+    cursor: pointer;
+}
+.dark #btn1:hover,.dark #btn2:hover{
+    background-color:black;
+}
+.dark #theme-btn{
+    padding:2px;
+    height: 30px;
+    width:60px;
+    margin:10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:1.3em;
+    border: 2px double rgb(12, 12, 12);
+    border-radius: 5px;
+}
+.dark #sms:hover{
+    background-color: black;
+    color:white;
+    cursor: pointer;
+}
+.dark #logo-section{
+    margin:50px 50px;
+    height: 300px;
+    width: 300px;
+    outline: 1px solid rgb(133, 130, 133);
+    color:aliceblue;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 18px;
+    background-color: var(--bg-color);
+}
+.dark #logo-section :hover{
+    font-size: 20px;
+    transform: translateY(-2px);
+}
+.dark #technical,.dark #contact{
+    padding:50px 100px;
+    margin-top:0px;
+    text-align: center;
+    color:white;
+    height: 90vh;
+    width: 75vw;
+    background-color:  rgb(71, 70, 70);
+}
+.dark #skills-container{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: row;
+    gap:30px
+}
+.dark .card{
+    height: 250px;
+    width: 400px;
+    border: 1px solid rgb(165, 149, 165);
+    border-radius:10px;
+    background-color: rgb(71, 70, 70);;
+    text-align: center;
+    transition: 0.5s;
+}
+.dark #card:hover{
+    transform: translateY(-3px);
+}
+.dark .skills p {
+padding: 8px;
+text-align: center;
+justify-content: center;
+margin-top:0px;
+margin-bottom: 0px;
+font-size: 18px;
+display: inline;
+height: 33px;
+width: 100px;
+background-color: rgb(71, 70, 71);
+border:1px solid white;
+border-radius: 5px;
+}
+.dark .skills{
+    margin:40px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:10px
+    
+}
+.dark .skills >p:hover{
+    background-color: rgb(22, 22, 22);
+    transform: translateY(-3px);
+}
+.dark #projects-box{
+    margin-top:40px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 20px;
+}
+.dark .project-card{
+    padding:10px 20px;
+    height: 450px;
+    width:380px;
+    border-radius: 10px;
+    background-color: rgb(99, 96, 99);
+    color:white;
+    text-align: left;
+}
+.dark .project-card p{
+    margin-top:15px;
+    text-align: justify;
+}
+.dark img{margin: 20px;
+    height:200px;
+    width:350px; 
+    border-radius: 5px;   
+}
+.dark #tools span{
+height: 15px;
+width: 50px;
+background-color: white;
+border-radius: 5px;
+color:rgb(63, 56, 63);
+text-align: justify;
+padding: 3px;
+}
+.dark #contact-fields{
+    margin:90px 0px;
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+}
+.dark .links{
+    height: 30px;
+    width:300px;
+    padding:6px 10px;
+    background-color: white;
+    color: var(--bg-color);
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.dark .links i{
+    color:black
+}
+.dark .links a{
+    padding:5px 5px 10px;
+    display: inline;
+    text-decoration: none;
+    color: var(--bg-color);
+}
+.dark i{
+    color:var(--text-color);
+    font-size: large;
+}
+.dark input{
+    height: 30px;
+    width:250px;
+    background-color: rgb(17, 17, 17);
+    color: white;
+    border:none;
+    border-radius: 5px;
+    margin:10px 0px;
+}
+.dark #message{
+    height: 100px;
+    width:250px;
+    background-color: rgb(17, 17, 17);
+    color: white;
+    border:none;
+    border-radius: 5px;
+    margin:10px 0px;
+}
+.dark input::placeholder{
+    color: white;
+    padding:5px 10px;
+}
+.dark #message::placeholder{
+    padding-left: 10px;
+    text-align: left;
+}
+.dark form{
+    color:white;
+    padding: 20px 20px;
+    height: 80%;
+    width: 40%;
+    background-color: rgb(109, 107, 107);
+    display: flex;
+    flex-direction: column;
+    border: none;
+    border-radius: 5px;
+}
+.dark #contact-text{
+    text-align: left ;
+    align-content: center;
+    height: max-content;
+    width: 50%;
+}
+.dark #contact-text h1{
+    margin-top: 5px;
+    margin-bottom:5px;  
+}
+.dark #sms{
+    height: 30px;
+    width: max-content;
+    padding: 5px 10px;
+    background-color: grey;
+    border:none;
+    border-radius: 5px;
+    color:white;
+    transition:0.2s;
+}
+.dark #sms:hover{
+    background-color:black;
+}

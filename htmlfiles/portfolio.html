@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./static/portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body class="{{ theme }}">
+    <header>
+        <h2 id="Name">Peyyala Santosh Pavani</h2>
+            <div id="links">
+                <a href="#name-section">Home</a>
+                <a href="#about">About</a>
+                <a href="#technical">Skills</a>
+                <a href="#projects">Project</a>
+                <a href="#contact">Contact</a>
+                <a href="/change-theme/{% if theme=='dark' %}light{% else %}dark{% endif %}"><button type="button" value="{{ theme }}"><i class="fa-regular fa-lightbulb"></i>
+                {% if theme=="dark" %}
+            light
+        {% else %}
+    dark
+    {% endif %}
+</button></a>
+            </div>
+    </header>
+    <main>
+    <section id="name-section">
+        <div id="text">
+        <h3>Hello, I am </h3>
+        <h1>Peyyala, Santosh Pavani</h1>
+        <h3>Python Full Stack Developer</h3>
+    <p>Computer Science Engineering graduate with a strong foundation in Python, SQL, DBMS, C/C++, HTML and CSS, with hands-on experience developing Python-based applications and working with databases.Seeking a Python Developer opportunity to Python build reliable, scalable and user-focused software solutions.
+        </p>
+        <a href="#projects"><button type="submit" id="btn1">View My Work</button></a>
+        <a href="#contact"><button type="submit" id="btn2">Get in Touch</button></a>
+        </div>
+        <section id="logo-section"><br /><br /><br /><br /><br />
+            <h4>Peyyala Santosh Pavani</h4>
+        </section>
+    </section>
+    <section id="about">
+        <h1>About me</h1>
+        <h2>Get to know me Better</h2>
+        <p>Computer Science Engineering graduate with a strong foundation in Python, SQL, DBMS, C/C++, HTML and CSS, with hands-on experience developing Python-based applications and working with databases. 
+        Familiar with FastAPI, REST API development, CRUD operations, Pydantic validation and API testing using Swagger. Strong problem-solving, debugging, analytical and communication skills, with GATE qualification in 2025.
+        Seeking a Python Developer opportunity to build reliable, scalable and user-focused software solutions.
+</p>
+<p>I'm a backend developer focused on building clean, fast and reliable REST APIs with Python and FastAPI.
+    I work with Pydantic for validation,SQLAlchemy for database modeling, and MySQL for persistent storage, with a strong
+    focus on writing structured, maintainable code. My recent work includes building a full Task Manager API with CRUD operations,
+    filtering, sorting and pagination. I'm currently expanding into authentication with JWT, Alembic migrations, and deployment with Docker, with the goal of building production-ready
+    backednd systems.
+</p>
+    </section>
+    <section id="technical">
+        <h1>Technical Skills</h1>
+        <h2>Technologies I work with</h2>
+        <div id="skills-container">
+            <div class="card">
+                <h2>FrontEnd</h2>
+                <div class="skills">
+                <p><i class="fa-brands fa-html5"></i>HTML</p>
+                <p><i class="fa-brands fa-css3-alt"></i>CSS3</p>
+                <p><i class="fa-brands fa-js"></i>JavaScript</p>
+                <p><i class="fa-brands fa-react"></i>React</p>
+                </div>
+            </div>
+            <div class="card">
+                <h2>Backend</h2>
+                <div class="skills">
+                <p><i class="fa-brands fa-python"></i>Python</p>
+                <p><i class="fa-solid fa-code"></i>FastAPI</p>
+                <p><i class="fa-solid fa-database"></i>SQLDB</p>
+                <p><i class="fa-regular fa-map"></i>SQLAlchemy</p>
+                </div>
+            </div>
+            <div class="card">
+                <h2>Tools & Others</h2>
+                <div class="skills">
+                <p><i class="fa-brands fa-git-alt"></i>Git</p>
+                <p><i class="fa-brands fa-github"></i>Github</p>
+                <p><i class="fa-solid fa-cloud"></i>Cloud Deployement</p>
+                <p><i class="fa-brands fa-docker"></i>Docker</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <h1>Featured Projects</h1>
+        <h3>Some of my Recent Works</h3>
+        <div id="projects-box">
+            <div class="project-card">
+            <img src="./static/lbw.png">
+            <div id="project-text">
+                <h2>Low Birth Weight Prediction</h2>
+                <p>Worked on Designing a pre-birth weight prediction model with a UI. This model takes physical parameters of the parents and produces an output
+                </p>
+                <div id="tools">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Flask</span>
+                    <span>Python</span>
+                </div>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="./static/epf.jpeg">
+            <div id="project-text">
+                <h2>Expense Tracker</h2>
+                <p>
+                    Designed an Expense Tracker that stores and tracks a user expense on a daily basis. This helps users to track and manage their budget struggle free.
+                    It helps the users maintain a healthy expense score.
+                </p>
+                <div id="tools">
+                    <span>HTML</span>
+                    <span>FastAPI</span>
+                    <span>Python</span>
+                </div>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="./static/pfl.jpeg">
+            <div id="project-text">
+                <h2>Portfolio</h2>
+                <p>
+                    Developed a portfolio of myself using tools like HTML,CSS,Python,FastAPI. This website provides the interface related to my professional journey.
+                </p>
+                <div id="tools">
+                    <span>CSS</span>
+                    <span>HTML</span>
+                    <span>FastAPI</span>
+                    <span>Python</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+    <section id="contact">
+        <h1>Get in Touch</h1>
+        <h2>Let's work together on your next project</h2>
+        <div id="contact-fields">
+        <div id="contact-text">
+            <h1>Let's connect👋</h1>
+            <p>I am always interested in new opportunities and exciting projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+            <div class="links"><i class="fa-regular fa-envelope-open"></i><a href="">pavani.work123@gmail.com</a></div>
+            <div class="links"><i class="fa-brands fa-github"></i><a href="">github.com/pavaniwork123-sketch</a></div>
+            <div class="links"><i class="fa-brands fa-linkedin"></i><a href="">Linkedin Profile</a></div>
+        </div>
+        <form action="/storemessages" method="post">
+            <input type="text" name="name" placeholder="Your Name">
+            <input type="text" name="email" placeholder="Your Email">
+            <input type="text" name="Context" placeholder="Subject">
+            <input type="text" name="message" id="message" placeholder="Your message....">
+            <button type="submit" id="sms">Send message</button>
+        </form>
+        </div>
+    </section>
+    </main>
+    <footer>
+        &copy; Designed by Santosh Pavani Peyyala in 2026
+    </footer>
+</body>
+</html>
